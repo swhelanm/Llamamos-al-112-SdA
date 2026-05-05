@@ -1,0 +1,1697 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260505214215WQ7AKX</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260505214215QZ7J65</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>¡Llamamos al 112! – Descripción de la SdA</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1778002067651</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-mosw8o4i-96ff5cvh5</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Intención Educativa</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Intención Educativa</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Intención Educativa</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Intención Educativa</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mosw8o4i-96ff5cvh5</odePageId>
+      <odeBlockId>block-1775389611399-a1r623cmw</odeBlockId>
+      <blockName>Descripción de la Situación de Aprendizaje</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mosw8o4i-96ff5cvh5</odePageId>
+          <odeBlockId>block-1775389611399-a1r623cmw</odeBlockId>
+          <odeIdeviceId>idevice-1775389611396-2b7jdiy1q</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>"¡Llamamos al 112!" </strong>surge de la necesidad de trabajar desde edades tempranas la educación para la seguridad y la prevención de riesgos, un ámbito directamente vinculado al desarrollo personal y social del alumnado de Educación Infantil. El número de emergencias 112 es un contenido de alto valor vital: conocerlo y saber cuándo y cómo usarlo puede marcar una diferencia real en la vida de los niños, niñas y sus familias.</p>
+<p>La SdA aprovecha la atracción natural que los niños y niñas de 4 años sienten por las sirenas, los vehículos de emergencias y las profesiones de ayuda, convirtiendo ese interés en el motor de un aprendizaje significativo, globalizado y competencial. A través del juego dramático, la producción digital y el trabajo cooperativo, el alumnado construye conocimiento de forma activa y lo comunica mediante formatos multimodales (infografía y podcast).</p>
+<p><strong>Impacto esperado</strong>: Se espera que el alumnado sea capaz de identificar situaciones de emergencia, conocer el número 112 y los principales servicios asociados, y comprender que en esas situaciones hay personas preparadas para ayudar. Además, la difusión del podcast y la infografía en el blog de aula permite que las familias participen del aprendizaje y refuercen estos contenidos en el hogar, ampliando el impacto más allá del aula.</p>
+<p><strong>Relación con los ODS y Retos del siglo XXI</strong></p>
+<p><strong>ODS 3 – Salud y bienestar: </strong>se trabaja la prevención de riesgos y la respuesta ante emergencias como parte de una vida segura y saludable.<br /><strong>ODS 4 – Educación de calidad:</strong> se promueve una educación inclusiva, equitativa y de calidad desde las primeras etapas, con metodologías activas y uso de tecnología.<br /><strong>ODS 16 – Paz, justicia e instituciones sólidas:</strong> se fomenta el conocimiento de los servicios públicos y el valor de quienes trabajan por la seguridad colectiva.<br /><strong>Retos del siglo XXI: </strong>competencia digital, comunicación multimodal, pensamiento crítico, ciudadanía activa y responsable, y aprendizaje cooperativo.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1775389611396-2b7jdiy1q","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>\"¡Llamamos al 112!\" </strong>surge de la necesidad de trabajar desde edades tempranas la educación para la seguridad y la prevención de riesgos, un ámbito directamente vinculado al desarrollo personal y social del alumnado de Educación Infantil. El número de emergencias 112 es un contenido de alto valor vital: conocerlo y saber cuándo y cómo usarlo puede marcar una diferencia real en la vida de los niños, niñas y sus familias.</p>\n<p>La SdA aprovecha la atracción natural que los niños y niñas de 4 años sienten por las sirenas, los vehículos de emergencias y las profesiones de ayuda, convirtiendo ese interés en el motor de un aprendizaje significativo, globalizado y competencial. A través del juego dramático, la producción digital y el trabajo cooperativo, el alumnado construye conocimiento de forma activa y lo comunica mediante formatos multimodales (infografía y podcast).</p>\n<p><strong>Impacto esperado</strong>: Se espera que el alumnado sea capaz de identificar situaciones de emergencia, conocer el número 112 y los principales servicios asociados, y comprender que en esas situaciones hay personas preparadas para ayudar. Además, la difusión del podcast y la infografía en el blog de aula permite que las familias participen del aprendizaje y refuercen estos contenidos en el hogar, ampliando el impacto más allá del aula.</p>\n<p><strong>Relación con los ODS y Retos del siglo XXI</strong></p>\n<p><strong>ODS 3 – Salud y bienestar: </strong>se trabaja la prevención de riesgos y la respuesta ante emergencias como parte de una vida segura y saludable.<br /><strong>ODS 4 – Educación de calidad:</strong> se promueve una educación inclusiva, equitativa y de calidad desde las primeras etapas, con metodologías activas y uso de tecnología.<br /><strong>ODS 16 – Paz, justicia e instituciones sólidas:</strong> se fomenta el conocimiento de los servicios públicos y el valor de quienes trabajan por la seguridad colectiva.<br /><strong>Retos del siglo XXI: </strong>competencia digital, comunicación multimodal, pensamiento crítico, ciudadanía activa y responsable, y aprendizaje cooperativo.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mosw8o4v-9mtpi7vbp</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Elementos Curriculares</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Elementos Curriculares</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Elementos Curriculares</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mosw8o4v-9mtpi7vbp</odePageId>
+      <odeBlockId>block-1775397018061-8rgt7zyw5</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mosw8o4v-9mtpi7vbp</odePageId>
+          <odeBlockId>block-1775397018061-8rgt7zyw5</odeBlockId>
+          <odeIdeviceId>idevice-1775397018057-42awzhu9z</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Competencias clave y descriptores operativos</strong></p>
+<table border="1" style="width: 100.056%;">
+<tbody>
+<tr>
+<td style="width: 49.9726%; text-align: justify;"><strong>Competencia clave</strong></td>
+<td style="width: 49.9726%; text-align: justify;"><strong>Descriptor operativo</strong></td>
+</tr>
+<tr>
+<td style="width: 49.9726%; text-align: justify;">Competencia en comunicación lingüística (CCL)</td>
+<td style="width: 49.9726%; text-align: justify;">CCL1 – Se expresa oralmente con progresiva corrección, riqueza léxica e intención comunicativa en situaciones cotidianas y de aprendizaje<br />Competencia digital (CD)</td>
+</tr>
+<tr>
+<td style="width: 49.9726%; text-align: justify;">Competencia digital (CD)</td>
+<td style="width: 49.9726%; text-align: justify;">CD1 – Utiliza de forma guiada herramientas digitales sencillas para buscar información, crear contenidos y comunicarse</td>
+</tr>
+<tr>
+<td style="width: 49.9726%; text-align: justify;">Competencia personal, social y de aprender a aprender (CPSAA)</td>
+<td style="width: 49.9726%; text-align: justify;">CPSAA1 – Participa en situaciones de aprendizaje cooperativo mostrando respeto, empatía e interés por las aportaciones de los demás<br />Competencia ciudadana (CC)</td>
+</tr>
+<tr>
+<td style="width: 49.9726%; text-align: justify;">Competencia ciudadana (CC)</td>
+<td style="width: 49.9726%; text-align: justify;">CC2 – Reconoce algunos servicios públicos y su función social, valorando la importancia de las personas que trabajan por el bienestar colectivo<br />Competencia en conciencia y expresión culturales (CCEC)</td>
+</tr>
+<tr>
+<td style="width: 49.9726%; text-align: justify;">Competencia en conciencia y expresión culturales (CCEC)</td>
+<td style="width: 49.9726%; text-align: justify;">CCEC4 – Elabora producciones plásticas, orales y audiovisuales sencillas con intención comunicativa y estética</td>
+</tr>
+</tbody>
+</table>
+<p><br /></p>
+<p style="text-align: justify;"><strong>Competencias específicas</strong></p>
+<ul style="text-align: justify;">
+<li><strong>CE1 (Área 1 – Crecimiento en armonía)</strong>: Participar en actividades grupales respetando las normas de convivencia, mostrando empatía y colaborando con los iguales en la resolución de tareas comunes, gestionando progresivamente las propias emociones.</li>
+<li><strong>CE3 (Área 2 – Descubrimiento y exploración del entorno)</strong>: Explorar de forma curiosa el entorno natural y social próximo, identificando algunas características de los servicios comunitarios y estableciendo relaciones entre las situaciones de emergencia y las personas que las atienden.</li>
+<li><strong>CE4 (Área 2 – Descubrimiento y exploración del entorno): </strong>Iniciarse en el uso responsable y creativo de herramientas digitales para explorar, crear y comunicar, con el acompañamiento de la docente.</li>
+<li><strong>CE5 (Área 3 – Comunicación y representación):</strong> Expresar y comunicar vivencias, emociones e ideas mediante diferentes lenguajes (verbal, plástico, audiovisual y digital), mostrando progresiva intencionalidad comunicativa y disfrutando del proceso creativo.</li>
+</ul>
+<p style="text-align: justify;"><br /><strong>Saberes básicos integrados</strong></p>
+<p style="text-align: justify;">Área 1 – Crecimiento en armonía:</p>
+<ul style="text-align: justify;">
+<li>El trabajo cooperativo: roles en el grupo, turnos y escucha activa.</li>
+<li>Reconocimiento y expresión de emociones ante situaciones de peligro o miedo.</li>
+<li>Hábitos de seguridad personal: situaciones de riesgo y pautas de actuación básicas.</li>
+</ul>
+<p style="text-align: justify;">Área 2 – Descubrimiento y exploración del entorno:</p>
+<ul style="text-align: justify;">
+<li>El 112: qué es, para qué sirve y cuándo se llama.</li>
+<li>Los servicios de emergencias: bomberos, ambulancia/sanitarios, policía y salvamento.</li>
+<li>Las profesiones de ayuda: funciones, uniformes y vehículos.</li>
+<li>Primeras aproximaciones al uso de herramientas digitales para explorar el entorno.<br /><br /></li>
+</ul>
+<p style="text-align: justify;">Área 3 – Comunicación y representación:</p>
+<ul style="text-align: justify;">
+<li>Lenguaje oral: vocabulario específico de emergencias, exposición oral sencilla, el podcast como formato comunicativo.</li>
+<li>Lenguaje plástico y visual: la infografía como herramienta de comunicación multimodal.</li>
+<li>Lenguaje audiovisual y digital: uso guiado de Genially y GarageBand/Audacity.</li>
+<li>El juego dramático y el role-play como formas de representación de la realidad.</li>
+</ul>
+<p style="text-align: justify;"><br /><strong>Criterios de evaluación</strong></p>
+<table border="1" style="width: 100.056%;">
+<tbody>
+<tr>
+<td style="width: 49.9154%; text-align: justify;"><strong>Competencia específica</strong></td>
+<td style="width: 49.9154%; text-align: justify;"><strong>Criterio de evaluación</strong></td>
+</tr>
+<tr>
+<td style="width: 49.9154%;">CE1<br /></td>
+<td style="width: 49.9154%;">1.1 Participa activamente en las tareas grupales, respetando los turnos y valorando las aportaciones de los compañeros/as.</td>
+</tr>
+<tr>
+<td style="width: 49.9154%;">CE1</td>
+<td style="width: 49.9154%;">1.2 Identifica situaciones cotidianas de riesgo y verbaliza pautas básicas de actuación.</td>
+</tr>
+<tr>
+<td style="width: 49.9154%;">CE3</td>
+<td style="width: 49.9154%;">3.1 Identifica el 112 como número de emergencias y nombra al menos tres servicios asociados.</td>
+</tr>
+<tr>
+<td style="width: 49.9154%;">CE3</td>
+<td style="width: 49.9154%;">3.2 Diferencia situaciones de emergencia de situaciones cotidianas no urgentes.</td>
+</tr>
+<tr>
+<td style="width: 49.9154%;">CE4</td>
+<td style="width: 49.9154%;">4.1 Utiliza de forma guiada herramientas digitales (Genially, GarageBand) para crear y compartir producciones sencillas.</td>
+</tr>
+<tr>
+<td style="width: 49.9154%;">CE5</td>
+<td style="width: 49.9154%;">5.1 Elabora, con apoyo docente, una infografía interactiva que comunica información sobre los servicios de emergencias.</td>
+</tr>
+<tr>
+<td style="width: 49.9154%;">CE5</td>
+<td style="width: 49.9154%;">5.2 Participa en la grabación de un podcast expresándose oralmente con claridad e intención comunicativa.</td>
+</tr>
+<tr>
+<td style="width: 49.9154%;">CE5</td>
+<td style="width: 49.9154%;">5.3 Representa mediante el dibujo y la expresión oral su visión de los profesionales de emergencias.</td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: justify;"><br /><br /><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1775397018057-42awzhu9z","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Competencias clave y descriptores operativos</strong></p>\n<table border=\"1\" style=\"width: 100.056%;\">\n<tbody>\n<tr>\n<td style=\"width: 49.9726%; text-align: justify;\"><strong>Competencia clave</strong></td>\n<td style=\"width: 49.9726%; text-align: justify;\"><strong>Descriptor operativo</strong></td>\n</tr>\n<tr>\n<td style=\"width: 49.9726%; text-align: justify;\">Competencia en comunicación lingüística (CCL)</td>\n<td style=\"width: 49.9726%; text-align: justify;\">CCL1 – Se expresa oralmente con progresiva corrección, riqueza léxica e intención comunicativa en situaciones cotidianas y de aprendizaje<br />Competencia digital (CD)</td>\n</tr>\n<tr>\n<td style=\"width: 49.9726%; text-align: justify;\">Competencia digital (CD)</td>\n<td style=\"width: 49.9726%; text-align: justify;\">CD1 – Utiliza de forma guiada herramientas digitales sencillas para buscar información, crear contenidos y comunicarse</td>\n</tr>\n<tr>\n<td style=\"width: 49.9726%; text-align: justify;\">Competencia personal, social y de aprender a aprender (CPSAA)</td>\n<td style=\"width: 49.9726%; text-align: justify;\">CPSAA1 – Participa en situaciones de aprendizaje cooperativo mostrando respeto, empatía e interés por las aportaciones de los demás<br />Competencia ciudadana (CC)</td>\n</tr>\n<tr>\n<td style=\"width: 49.9726%; text-align: justify;\">Competencia ciudadana (CC)</td>\n<td style=\"width: 49.9726%; text-align: justify;\">CC2 – Reconoce algunos servicios públicos y su función social, valorando la importancia de las personas que trabajan por el bienestar colectivo<br />Competencia en conciencia y expresión culturales (CCEC)</td>\n</tr>\n<tr>\n<td style=\"width: 49.9726%; text-align: justify;\">Competencia en conciencia y expresión culturales (CCEC)</td>\n<td style=\"width: 49.9726%; text-align: justify;\">CCEC4 – Elabora producciones plásticas, orales y audiovisuales sencillas con intención comunicativa y estética</td>\n</tr>\n</tbody>\n</table>\n<p><br /></p>\n<p style=\"text-align: justify;\"><strong>Competencias específicas</strong></p>\n<ul style=\"text-align: justify;\">\n<li><strong>CE1 (Área 1 – Crecimiento en armonía)</strong>: Participar en actividades grupales respetando las normas de convivencia, mostrando empatía y colaborando con los iguales en la resolución de tareas comunes, gestionando progresivamente las propias emociones.</li>\n<li><strong>CE3 (Área 2 – Descubrimiento y exploración del entorno)</strong>: Explorar de forma curiosa el entorno natural y social próximo, identificando algunas características de los servicios comunitarios y estableciendo relaciones entre las situaciones de emergencia y las personas que las atienden.</li>\n<li><strong>CE4 (Área 2 – Descubrimiento y exploración del entorno): </strong>Iniciarse en el uso responsable y creativo de herramientas digitales para explorar, crear y comunicar, con el acompañamiento de la docente.</li>\n<li><strong>CE5 (Área 3 – Comunicación y representación):</strong> Expresar y comunicar vivencias, emociones e ideas mediante diferentes lenguajes (verbal, plástico, audiovisual y digital), mostrando progresiva intencionalidad comunicativa y disfrutando del proceso creativo.</li>\n</ul>\n<p style=\"text-align: justify;\"><br /><strong>Saberes básicos integrados</strong></p>\n<p style=\"text-align: justify;\">Área 1 – Crecimiento en armonía:</p>\n<ul style=\"text-align: justify;\">\n<li>El trabajo cooperativo: roles en el grupo, turnos y escucha activa.</li>\n<li>Reconocimiento y expresión de emociones ante situaciones de peligro o miedo.</li>\n<li>Hábitos de seguridad personal: situaciones de riesgo y pautas de actuación básicas.</li>\n</ul>\n<p style=\"text-align: justify;\">Área 2 – Descubrimiento y exploración del entorno:</p>\n<ul style=\"text-align: justify;\">\n<li>El 112: qué es, para qué sirve y cuándo se llama.</li>\n<li>Los servicios de emergencias: bomberos, ambulancia/sanitarios, policía y salvamento.</li>\n<li>Las profesiones de ayuda: funciones, uniformes y vehículos.</li>\n<li>Primeras aproximaciones al uso de herramientas digitales para explorar el entorno.<br /><br /></li>\n</ul>\n<p style=\"text-align: justify;\">Área 3 – Comunicación y representación:</p>\n<ul style=\"text-align: justify;\">\n<li>Lenguaje oral: vocabulario específico de emergencias, exposición oral sencilla, el podcast como formato comunicativo.</li>\n<li>Lenguaje plástico y visual: la infografía como herramienta de comunicación multimodal.</li>\n<li>Lenguaje audiovisual y digital: uso guiado de Genially y GarageBand/Audacity.</li>\n<li>El juego dramático y el role-play como formas de representación de la realidad.</li>\n</ul>\n<p style=\"text-align: justify;\"><br /><strong>Criterios de evaluación</strong></p>\n<table border=\"1\" style=\"width: 100.056%;\">\n<tbody>\n<tr>\n<td style=\"width: 49.9154%; text-align: justify;\"><strong>Competencia específica</strong></td>\n<td style=\"width: 49.9154%; text-align: justify;\"><strong>Criterio de evaluación</strong></td>\n</tr>\n<tr>\n<td style=\"width: 49.9154%;\">CE1<br /></td>\n<td style=\"width: 49.9154%;\">1.1 Participa activamente en las tareas grupales, respetando los turnos y valorando las aportaciones de los compañeros/as.</td>\n</tr>\n<tr>\n<td style=\"width: 49.9154%;\">CE1</td>\n<td style=\"width: 49.9154%;\">1.2 Identifica situaciones cotidianas de riesgo y verbaliza pautas básicas de actuación.</td>\n</tr>\n<tr>\n<td style=\"width: 49.9154%;\">CE3</td>\n<td style=\"width: 49.9154%;\">3.1 Identifica el 112 como número de emergencias y nombra al menos tres servicios asociados.</td>\n</tr>\n<tr>\n<td style=\"width: 49.9154%;\">CE3</td>\n<td style=\"width: 49.9154%;\">3.2 Diferencia situaciones de emergencia de situaciones cotidianas no urgentes.</td>\n</tr>\n<tr>\n<td style=\"width: 49.9154%;\">CE4</td>\n<td style=\"width: 49.9154%;\">4.1 Utiliza de forma guiada herramientas digitales (Genially, GarageBand) para crear y compartir producciones sencillas.</td>\n</tr>\n<tr>\n<td style=\"width: 49.9154%;\">CE5</td>\n<td style=\"width: 49.9154%;\">5.1 Elabora, con apoyo docente, una infografía interactiva que comunica información sobre los servicios de emergencias.</td>\n</tr>\n<tr>\n<td style=\"width: 49.9154%;\">CE5</td>\n<td style=\"width: 49.9154%;\">5.2 Participa en la grabación de un podcast expresándose oralmente con claridad e intención comunicativa.</td>\n</tr>\n<tr>\n<td style=\"width: 49.9154%;\">CE5</td>\n<td style=\"width: 49.9154%;\">5.3 Representa mediante el dibujo y la expresión oral su visión de los profesionales de emergencias.</td>\n</tr>\n</tbody>\n</table>\n<p style=\"text-align: justify;\"><br /><br /><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mosw8o4x-yf9aobpsb</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Metodologías Activas</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Metodologías Activas</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Metodologías Activas</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mosw8o4x-yf9aobpsb</odePageId>
+      <odeBlockId>block-1775397817577-gejkptt3a</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mosw8o4x-yf9aobpsb</odePageId>
+          <odeBlockId>block-1775397817577-gejkptt3a</odeBlockId>
+          <odeIdeviceId>idevice-1775397817571-gpjtcvkpf</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En esta SdA se combinan las siguientes metodologías activas, en coherencia con los principios del DUA y el enfoque competencial del currículo de Infantil:</p>
+<p><strong>Aprendizaje Basado en Proyectos (ABP): t</strong>oda la SdA se articula en torno a una pregunta motriz: "¿Qué hacemos cuando hay una emergencia?". El alumnado investiga, crea y comunica sus aprendizajes a través de productos reales (infografía interactiva y podcast), dotando de sentido y funcionalidad a todo el proceso.</p>
+<p><strong>Aprendizaje Cooperativo: </strong>se utilizan estructuras cooperativas adaptadas a Educación Infantil: trabajo en grupos heterogéneos con roles rotativos (portavoz, encargado de materiales, ayudante digital, comprobador). Cada miembro del grupo tiene una función real e imprescindible para el producto final.</p>
+<p><strong>Aprendizaje a través del juego (Gamificación y juego dramático): </strong>el role-play de la llamada al 112 (sesión 4) permite al alumnado vivenciar de forma segura y lúdica una situación de emergencia. Se incorporan elementos de gamificación: insignias de "Agente del 112" que el alumnado recibe al superar cada fase de la SdA.</p>
+<p><strong>Aprendizaje con tecnología (DigComp): </strong>el uso de herramientas digitales (Genially, GarageBand) no es un fin en sí mismo, sino un medio para comunicar aprendizajes. Se trabaja la competencia digital desde una perspectiva creativa, crítica y responsable, adaptada a la etapa.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1775397817571-gpjtcvkpf","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En esta SdA se combinan las siguientes metodologías activas, en coherencia con los principios del DUA y el enfoque competencial del currículo de Infantil:</p>\n<p><strong>Aprendizaje Basado en Proyectos (ABP): t</strong>oda la SdA se articula en torno a una pregunta motriz: \"¿Qué hacemos cuando hay una emergencia?\". El alumnado investiga, crea y comunica sus aprendizajes a través de productos reales (infografía interactiva y podcast), dotando de sentido y funcionalidad a todo el proceso.</p>\n<p><strong>Aprendizaje Cooperativo: </strong>se utilizan estructuras cooperativas adaptadas a Educación Infantil: trabajo en grupos heterogéneos con roles rotativos (portavoz, encargado de materiales, ayudante digital, comprobador). Cada miembro del grupo tiene una función real e imprescindible para el producto final.</p>\n<p><strong>Aprendizaje a través del juego (Gamificación y juego dramático): </strong>el role-play de la llamada al 112 (sesión 4) permite al alumnado vivenciar de forma segura y lúdica una situación de emergencia. Se incorporan elementos de gamificación: insignias de \"Agente del 112\" que el alumnado recibe al superar cada fase de la SdA.</p>\n<p><strong>Aprendizaje con tecnología (DigComp): </strong>el uso de herramientas digitales (Genially, GarageBand) no es un fin en sí mismo, sino un medio para comunicar aprendizajes. Se trabaja la competencia digital desde una perspectiva creativa, crítica y responsable, adaptada a la etapa.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mosw8o4z-qz4lc3luk</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Vinculación con proyectos y programas del centro</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Vinculación con proyectos y programas del centro</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Vinculación con proyectos y programas del centro</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mosw8o4z-qz4lc3luk</odePageId>
+      <odeBlockId>block-1775398808769-6j2xcnocg</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mosw8o4z-qz4lc3luk</odePageId>
+          <odeBlockId>block-1775398808769-6j2xcnocg</odeBlockId>
+          <odeIdeviceId>idevice-1775398808766-66cdj8ey1</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Plan Integral de Convivencia (PIC) y Plan de Mediación:</strong> la SdA "¡Llamamos al 112!" refuerza directamente los objetivos del Plan Integral de Convivencia del centro, al trabajar el valor de la ayuda mutua, el respeto y la seguridad colectiva. El conocimiento de los servicios de emergencias conecta con las actuaciones del Plan de Mediación, ya que el alumnado aprende que hay personas y recursos a los que acudir cuando surgen situaciones de dificultad, en paralelo al trabajo de mediación que se desarrolla en las tutorías a través del programa NINO y NINA.</p>
+<p><strong>Plan de Atención a la Diversidad (PAD) — Programa de Atención a la Diversidad:</strong> el diseño de la SdA desde los principios del Diseño Universal para el Aprendizaje (DUA) —recogidos expresamente en la PGA del centro— garantiza la participación de todo el alumnado, incluido el ACNEE/ACNEAE. Los múltiples agrupamientos, los apoyos visuales, la expresión oral y la producción digital ofrecen diversas vías de acceso y expresión del aprendizaje, en coherencia con las medidas de atención a la diversidad establecidas en el centro.</p>
+<p><strong>Programa de Acción Tutorial (PAT):</strong> esta SdA se vincula con el PAT en el trabajo de las competencias socioemocionales (reconocimiento de emociones ante situaciones de peligro o miedo) y con el fomento de hábitos saludables y de seguridad personal, contemplados entre las actuaciones específicas del PAT para Educación Infantil. El rol de los profesionales de emergencias como figuras de ayuda conecta con los valores de solidaridad y cuidado trabajados en tutoría.</p>
+<p><strong>Plan Digital de Centro — Proyecto Chromebook y Google for Education</strong>: la SdA contribuye directamente al objetivo 5 de la PGA: desarrollar las competencias digitales del alumnado desde las primeras etapas. El uso guiado de herramientas como Genially y GarageBand/Audacity está alineado con el Proyecto Chromebook y con el ecosistema Google for Education implantado en el centro. Se trabaja así el uso responsable, creativo y seguro de la tecnología, en coherencia con el Plan de Digitalización del Centro.</p>
+<p><strong>Programa de Innovación — Matemáticas Activas, Aprendizaje Cooperativo y ABP</strong>: la metodología de la SdA se apoya en tres de los programas de innovación educativa recogidos en la PGA (punto 9): el Aprendizaje Basado en Proyectos, el Aprendizaje Cooperativo con roles heterogéneos y la metodología de Matemáticas Activas aplicada en Educación Infantil, que sitúa al alumnado como protagonista de su aprendizaje a través del juego, la manipulación y la verbalización.</p>
+<p><strong>Programa HabLE — Bilingüismo:</strong> aunque el Programa HabLE se desarrolla principalmente a partir de Educación Primaria, en Educación Infantil se trabaja desde los primeros cursos el contacto con la lengua inglesa. La SdA puede incorporar vocabulario básico en inglés relacionado con las emergencias (nombres de los servicios, palabras clave como help, ambulance, firefighter, police), en coherencia con el enfoque comunicativo y de inmersión temprana del Programa HabLE.</p>
+<p><strong>Plan de Coeducación y vocaciones STEAM:</strong> la SdA contribuye al objetivo 4 de la PGA, que promueve la igualdad de oportunidades y las vocaciones STEAM. Se presentan los profesionales de emergencias de forma igualitaria, mostrando a mujeres y hombres en todos los roles (bomberas, médicas, policías). La elaboración de la infografía interactiva y el podcast fomenta además el interés por la tecnología desde edades tempranas en todo el alumnado.</p>
+<p><strong>Programa ApS — Aprendizaje-Servicio (Gastando Suela):</strong> la publicación del podcast en el blog de aula y la exposición del mural en el centro conecta con el espíritu del Aprendizaje-Servicio recogido en la PGA, en el que el alumnado produce y comparte conocimiento útil para su comunidad. El aprendizaje sobre el 112 tiene un valor real y transferible fuera del aula, que beneficia a las familias y al entorno del colegio.</p>
+<p><strong>Acción Pastoral del Centro:</strong> en coherencia con el ideario del Colegio Amor de Dios y su proyecto educativo basado en el amor, la empatía y el servicio a los demás, esta SdA trabaja el valor de ayudar y cuidar al prójimo como eje transversal. Los profesionales de emergencias son presentados como modelos de servicio y entrega a los otros, en línea con los valores evangélicos que inspiran la pastoral del centro.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1775398808766-66cdj8ey1","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Plan Integral de Convivencia (PIC) y Plan de Mediación:</strong> la SdA \"¡Llamamos al 112!\" refuerza directamente los objetivos del Plan Integral de Convivencia del centro, al trabajar el valor de la ayuda mutua, el respeto y la seguridad colectiva. El conocimiento de los servicios de emergencias conecta con las actuaciones del Plan de Mediación, ya que el alumnado aprende que hay personas y recursos a los que acudir cuando surgen situaciones de dificultad, en paralelo al trabajo de mediación que se desarrolla en las tutorías a través del programa NINO y NINA.</p>\n<p><strong>Plan de Atención a la Diversidad (PAD) — Programa de Atención a la Diversidad:</strong> el diseño de la SdA desde los principios del Diseño Universal para el Aprendizaje (DUA) —recogidos expresamente en la PGA del centro— garantiza la participación de todo el alumnado, incluido el ACNEE/ACNEAE. Los múltiples agrupamientos, los apoyos visuales, la expresión oral y la producción digital ofrecen diversas vías de acceso y expresión del aprendizaje, en coherencia con las medidas de atención a la diversidad establecidas en el centro.</p>\n<p><strong>Programa de Acción Tutorial (PAT):</strong> esta SdA se vincula con el PAT en el trabajo de las competencias socioemocionales (reconocimiento de emociones ante situaciones de peligro o miedo) y con el fomento de hábitos saludables y de seguridad personal, contemplados entre las actuaciones específicas del PAT para Educación Infantil. El rol de los profesionales de emergencias como figuras de ayuda conecta con los valores de solidaridad y cuidado trabajados en tutoría.</p>\n<p><strong>Plan Digital de Centro — Proyecto Chromebook y Google for Education</strong>: la SdA contribuye directamente al objetivo 5 de la PGA: desarrollar las competencias digitales del alumnado desde las primeras etapas. El uso guiado de herramientas como Genially y GarageBand/Audacity está alineado con el Proyecto Chromebook y con el ecosistema Google for Education implantado en el centro. Se trabaja así el uso responsable, creativo y seguro de la tecnología, en coherencia con el Plan de Digitalización del Centro.</p>\n<p><strong>Programa de Innovación — Matemáticas Activas, Aprendizaje Cooperativo y ABP</strong>: la metodología de la SdA se apoya en tres de los programas de innovación educativa recogidos en la PGA (punto 9): el Aprendizaje Basado en Proyectos, el Aprendizaje Cooperativo con roles heterogéneos y la metodología de Matemáticas Activas aplicada en Educación Infantil, que sitúa al alumnado como protagonista de su aprendizaje a través del juego, la manipulación y la verbalización.</p>\n<p><strong>Programa HabLE — Bilingüismo:</strong> aunque el Programa HabLE se desarrolla principalmente a partir de Educación Primaria, en Educación Infantil se trabaja desde los primeros cursos el contacto con la lengua inglesa. La SdA puede incorporar vocabulario básico en inglés relacionado con las emergencias (nombres de los servicios, palabras clave como help, ambulance, firefighter, police), en coherencia con el enfoque comunicativo y de inmersión temprana del Programa HabLE.</p>\n<p><strong>Plan de Coeducación y vocaciones STEAM:</strong> la SdA contribuye al objetivo 4 de la PGA, que promueve la igualdad de oportunidades y las vocaciones STEAM. Se presentan los profesionales de emergencias de forma igualitaria, mostrando a mujeres y hombres en todos los roles (bomberas, médicas, policías). La elaboración de la infografía interactiva y el podcast fomenta además el interés por la tecnología desde edades tempranas en todo el alumnado.</p>\n<p><strong>Programa ApS — Aprendizaje-Servicio (Gastando Suela):</strong> la publicación del podcast en el blog de aula y la exposición del mural en el centro conecta con el espíritu del Aprendizaje-Servicio recogido en la PGA, en el que el alumnado produce y comparte conocimiento útil para su comunidad. El aprendizaje sobre el 112 tiene un valor real y transferible fuera del aula, que beneficia a las familias y al entorno del colegio.</p>\n<p><strong>Acción Pastoral del Centro:</strong> en coherencia con el ideario del Colegio Amor de Dios y su proyecto educativo basado en el amor, la empatía y el servicio a los demás, esta SdA trabaja el valor de ayudar y cuidar al prójimo como eje transversal. Los profesionales de emergencias son presentados como modelos de servicio y entrega a los otros, en línea con los valores evangélicos que inspiran la pastoral del centro.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mosw8o50-1dmadpccv</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Actividades complementarias y extraescoalres</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Actividades complementarias y extraescoalres</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Actividades complementarias y extraescoalres</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mosw8o50-1dmadpccv</odePageId>
+      <odeBlockId>block-1775399071845-5v637kcby</odeBlockId>
+      <blockName>Vinculación de la SdA con las actividades complementarias del centr</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mosw8o50-1dmadpccv</odePageId>
+          <odeBlockId>block-1775399071845-5v637kcby</odeBlockId>
+          <odeIdeviceId>idevice-1775399071840-xooskdklh</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">La SdA "¡Llamamos al 112!" se enriquece gracias a varias de las actividades complementarias programadas para Educación Infantil en el curso 2025/2026 que se desarrollan a lo largo de todo el curso o en el tercer trimestre:</p>
+<p style="text-align: justify;"><strong>Red de Bibliotecas Públicas Municipales (a lo largo del curso — gratuita): </strong>las visitas a la biblioteca municipal, programadas para el alumnado de 4 y 5 años en el Área de Comunicación y Representación de la Realidad, complementan el trabajo de expresión oral desarrollado en la SdA. Se pueden seleccionar cuentos y álbumes ilustrados sobre bomberos, enfermeras o policías para trabajar antes o después de las sesiones.</p>
+<p style="text-align: justify;"><strong>Títeres (a lo largo del curso):</strong> las representaciones de títeres programadas para toda la etapa de Infantil refuerzan el lenguaje oral y la expresión dramática, competencias clave en la SdA. El role-play de la llamada al 112 y la grabación del podcast se nutren directamente del trabajo expresivo que estas actividades promueven.</p>
+<p style="text-align: justify;"><strong>La lengua de signos como recurso educativo — Fundación Vinjoy (a lo largo del curso — gratuita):</strong> refuerza los principios del DUA aplicados en la SdA al trabajar la comunicación desde un enfoque multimodal e inclusivo. Se puede aprovechar para incorporar algún signo básico relacionado con las emergencias (ayuda, peligro, llamar) en las sesiones del proyecto.</p>
+<p style="text-align: justify;"><strong>Fundación Banco de Alimentos de Asturias — Recogida (a lo largo del curso — gratuita): </strong>la participación en la recogida de alimentos refuerza los valores de solidaridad y cuidado de los demás que vertebran la SdA, conectando con el papel de los profesionales de emergencias como figuras de ayuda a la comunidad.</p>
+<p style="text-align: justify;"><strong>Los Amigos del Oso (a lo largo del curso — gratuita):</strong> actividad dirigida a todo el alumnado de Infantil vinculada al Área de Descubrimiento y Exploración del Entorno. Refuerza la conciencia medioambiental y el cuidado del entorno, valores complementarios a la educación para la seguridad y la prevención trabajada en la SdA.</p>
+<p style="text-align: justify;"><strong>Salidas previstas de los proyectos a realizar (a lo largo del curso): </strong>el centro contempla en su PGA salidas vinculadas a los proyectos de aula en curso. La SdA "¡Llamamos al 112!" podría dar lugar a una salida específica, como la visita a un parque de bomberos o la recepción en el centro de una unidad del 112 Asturias, previa gestión con el equipo directivo.</p>
+<p style="text-align: justify;"><strong>Salida a La Morgal — Lunes de Campo (9 de mayo — gratuita — 3er trimestre): </strong>esta salida al entorno natural puede aprovecharse para trabajar situaciones de seguridad en espacios abiertos y la importancia de actuar con calma y pedir ayuda ante una emergencia en el exterior, reforzando los aprendizajes de la SdA.</p>
+<p style="text-align: justify;"><strong>Día del Padre Usera (27 de abril — gratuita — 3er trimestre):</strong> celebración del ideario del centro basada en los valores de servicio, amor y entrega a los demás. Conecta directamente con el eje central de la SdA: los profesionales de emergencias como modelos de ayuda desinteresada a la comunidad.</p>
+<p style="text-align: justify;"> <br /><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1775399071840-xooskdklh","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">La SdA \"¡Llamamos al 112!\" se enriquece gracias a varias de las actividades complementarias programadas para Educación Infantil en el curso 2025/2026 que se desarrollan a lo largo de todo el curso o en el tercer trimestre:</p>\n<p style=\"text-align: justify;\"><strong>Red de Bibliotecas Públicas Municipales (a lo largo del curso — gratuita): </strong>las visitas a la biblioteca municipal, programadas para el alumnado de 4 y 5 años en el Área de Comunicación y Representación de la Realidad, complementan el trabajo de expresión oral desarrollado en la SdA. Se pueden seleccionar cuentos y álbumes ilustrados sobre bomberos, enfermeras o policías para trabajar antes o después de las sesiones.</p>\n<p style=\"text-align: justify;\"><strong>Títeres (a lo largo del curso):</strong> las representaciones de títeres programadas para toda la etapa de Infantil refuerzan el lenguaje oral y la expresión dramática, competencias clave en la SdA. El role-play de la llamada al 112 y la grabación del podcast se nutren directamente del trabajo expresivo que estas actividades promueven.</p>\n<p style=\"text-align: justify;\"><strong>La lengua de signos como recurso educativo — Fundación Vinjoy (a lo largo del curso — gratuita):</strong> refuerza los principios del DUA aplicados en la SdA al trabajar la comunicación desde un enfoque multimodal e inclusivo. Se puede aprovechar para incorporar algún signo básico relacionado con las emergencias (ayuda, peligro, llamar) en las sesiones del proyecto.</p>\n<p style=\"text-align: justify;\"><strong>Fundación Banco de Alimentos de Asturias — Recogida (a lo largo del curso — gratuita): </strong>la participación en la recogida de alimentos refuerza los valores de solidaridad y cuidado de los demás que vertebran la SdA, conectando con el papel de los profesionales de emergencias como figuras de ayuda a la comunidad.</p>\n<p style=\"text-align: justify;\"><strong>Los Amigos del Oso (a lo largo del curso — gratuita):</strong> actividad dirigida a todo el alumnado de Infantil vinculada al Área de Descubrimiento y Exploración del Entorno. Refuerza la conciencia medioambiental y el cuidado del entorno, valores complementarios a la educación para la seguridad y la prevención trabajada en la SdA.</p>\n<p style=\"text-align: justify;\"><strong>Salidas previstas de los proyectos a realizar (a lo largo del curso): </strong>el centro contempla en su PGA salidas vinculadas a los proyectos de aula en curso. La SdA \"¡Llamamos al 112!\" podría dar lugar a una salida específica, como la visita a un parque de bomberos o la recepción en el centro de una unidad del 112 Asturias, previa gestión con el equipo directivo.</p>\n<p style=\"text-align: justify;\"><strong>Salida a La Morgal — Lunes de Campo (9 de mayo — gratuita — 3er trimestre): </strong>esta salida al entorno natural puede aprovecharse para trabajar situaciones de seguridad en espacios abiertos y la importancia de actuar con calma y pedir ayuda ante una emergencia en el exterior, reforzando los aprendizajes de la SdA.</p>\n<p style=\"text-align: justify;\"><strong>Día del Padre Usera (27 de abril — gratuita — 3er trimestre):</strong> celebración del ideario del centro basada en los valores de servicio, amor y entrega a los demás. Conecta directamente con el eje central de la SdA: los profesionales de emergencias como modelos de ayuda desinteresada a la comunidad.</p>\n<p style=\"text-align: justify;\"> <br /><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mosw8o51-oscyimgho</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Atribución y descarga</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Atribución y descarga</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Atribución y descarga</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mosw8o51-oscyimgho</odePageId>
+      <odeBlockId>block-1775399291332-2bw724z95</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mosw8o51-oscyimgho</odePageId>
+          <odeBlockId>block-1775399291332-2bw724z95</odeBlockId>
+          <odeIdeviceId>idevice-1775399291328-xklv4a7c8</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Autoría</strong>: esta guía docente ha sido elaborada por Silvia Whelan Meana, tutora del aula de 4 años del Colegio Amor de Dios, Oviedo, en el marco del curso de formación en Competencia Digital Docente – Nivel B2.</p>
+<p><strong>Licencia</strong>: este recurso educativo abierto se publica bajo licencia:</p>
+<p>Creative Commons – Reconocimiento – Compartir Igual 4.0 Internacional (CC BY-SA 4.0)</p>
+<p>Eres libre de compartir y adaptar este material siempre que reconozcas la autoría y distribuyas las obras derivadas bajo la misma licencia. <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es" title="">Más información sobre la licencia CC BY-SA 4.0. </a></p>
+<p><strong>Descarga del fichero fuente: </strong>Puedes descargar el fichero fuente de esta situación de aprendizaje en formato .elp (eXeLearning) para editarlo y adaptarlo a tu contexto.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1775399291328-xklv4a7c8","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Autoría</strong>: esta guía docente ha sido elaborada por Silvia Whelan Meana, tutora del aula de 4 años del Colegio Amor de Dios, Oviedo, en el marco del curso de formación en Competencia Digital Docente – Nivel B2.</p>\n<p><strong>Licencia</strong>: este recurso educativo abierto se publica bajo licencia:</p>\n<p>Creative Commons – Reconocimiento – Compartir Igual 4.0 Internacional (CC BY-SA 4.0)</p>\n<p>Eres libre de compartir y adaptar este material siempre que reconozcas la autoría y distribuyas las obras derivadas bajo la misma licencia. <a href=\"https://creativecommons.org/licenses/by-sa/4.0/deed.es\" title=\"\">Más información sobre la licencia CC BY-SA 4.0. </a></p>\n<p><strong>Descarga del fichero fuente: </strong>Puedes descargar el fichero fuente de esta situación de aprendizaje en formato .elp (eXeLearning) para editarlo y adaptarlo a tu contexto.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mosw8o51-oscyimgho</odePageId>
+      <odeBlockId>block-1775399700295-hw3ugdqg3</odeBlockId>
+      <blockName>Descargar el archivo fuente</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mosw8o51-oscyimgho</odePageId>
+          <odeBlockId>block-1775399700295-hw3ugdqg3</odeBlockId>
+          <odeIdeviceId>idevice-1775399700288-7lc60lqzz</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><table class="exe-table exe-package-info"><caption>Información general sobre este recurso educativo</caption>
+<tbody>
+<tr>
+<th>Título</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-title">¡Llamamos al 112! – Descripción de la SdA</span></td>
+</tr>
+<tr>
+<th>Descripción</th>
+<td class="mceNonEditable exe-prop-locked">Guía docente de la Situación de Aprendizaje dirigida al alumnado de 4 años del Colegio Amor de Dios, Oviedo. Incluye intención educativa, elementos curriculares, metodologías activas y vinculación con los programas del centro.</td>
+</tr>
+<tr>
+<th>Autoría</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-author">-</span></td>
+</tr>
+<tr>
+<th>Licencia</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-license">creative commons: attribution - share alike 4.0</span></td>
+</tr>
+</tbody>
+</table>
+<p>Este contenido fue creado con <a href="https://exelearning.net/">eXeLearning</a>, el editor libre y de fuente abierta diseñado para crear recursos educativos.</p></div><p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#107275;color:#ffffff;">Descargar el archivo .elpx</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778004390587-9ghbsgdho</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>¡Llamamos al 112! — Recurso para el aula</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>¡Llamamos al 112! — Recurso para el aula</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778004626370-869pfi8zi</odePageId>
+  <odeParentPageId>page-1778004390587-9ghbsgdho</odeParentPageId>
+  <pageName>¿Cómo vamos a aprender? (Presentación y evaluación)</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>¿Cómo vamos a aprender? (Presentación y evaluación)</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778004626370-869pfi8zi</odePageId>
+      <odeBlockId>block-1778004802017-bxr8r33lp</odeBlockId>
+      <blockName>¡Bienvenidos y bienvenidas al proyecto &quot;¡Llamamos al 112!&quot;</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778004626370-869pfi8zi</odePageId>
+          <odeBlockId>block-1778004802017-bxr8r33lp</odeBlockId>
+          <odeIdeviceId>idevice-1778004802010-fq7ugdft3</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En este proyecto vamos a convertirnos en expertas y expertos en emergencias. Aprenderemos qué es el 112, para qué sirve, cuándo hay que llamar y quiénes son las personas que nos ayudan cuando lo necesitamos.</p>
+<p><strong>¿Qué vamos a hacer?</strong></p>
+<p>A lo largo de 9 sesiones vamos a:</p>
+<ul>
+<li>Escuchar cuentos y ver vídeos sobre los servicios de emergencias</li>
+<li>Jugar a ser reporteras y reporteros de emergencias</li>
+<li>Crear una infografía interactiva con Genially sobre los servicios del 112</li>
+<li>Grabar un podcast en el que explicaremos todo lo que hemos aprendido</li>
+<li>Construir un mural colectivo y hacer un dibujo individual</li>
+<li>¿Cómo trabajaremos?</li>
+</ul>
+<p>Trabajaremos de muchas formas distintas para que todas y todos podamos participar:</p>
+<ul>
+<li>En gran grupo en la asamblea</li>
+<li>En grupos pequeños de 3 o 4</li>
+<li>Por parejas</li>
+<li>De forma individual</li>
+<li>¿Cómo y cuándo se evaluará el trabajo?</li>
+</ul>
+<p>La evaluación será continua a lo largo de todo el proyecto. La docente observará el trabajo diario de cada alumna y alumno. Además, al final del proyecto se evaluarán dos productos:</p>
+<p>1. La infografía interactiva (Sesiones 6 y 7). Se evaluará con una lista de cotejo que recoge si la infografía incluye los elementos acordados, si tiene elementos interactivos y si el grupo ha colaborado en su elaboración.</p>
+<p>2. El podcast (Sesiones 8 y 9). Se evaluará con una rúbrica que valora la expresión oral, la claridad del mensaje, la participación de todos los miembros del grupo y la calidad del audio.</p>
+<p> <br /><strong>LISTA DE COTEJO - Infografía interactiva</strong></p>
+<table border="1" style="width: 100%;">
+<tbody>
+<tr>
+<td style="width: 24.9595%; text-align: center;"><strong>CRITERIO</strong></td>
+<td style="width: 24.9595%; text-align: center;"><strong>Sí</strong></td>
+<td style="width: 24.9595%; text-align: center;"><strong>En proceso</strong></td>
+<td style="width: 24.9595%; text-align: center;"><strong>No</strong></td>
+</tr>
+<tr>
+<td style="width: 24.9595%;"><strong>La infografía incluye el nombre del servicio de emergencias</strong></td>
+<td style="width: 24.9595%;"><br /></td>
+<td style="width: 24.9595%;"><br /></td>
+<td style="width: 24.9595%;"><br /></td>
+</tr>
+<tr>
+<td style="width: 24.9595%;"><strong>Aparece al menos una imagen del servicio</strong></td>
+<td style="width: 24.9595%;"><br /></td>
+<td style="width: 24.9595%;"><br /></td>
+<td style="width: 24.9595%;"><br /></td>
+</tr>
+<tr>
+<td style="width: 24.9595%;"><strong>Tiene algún elemento interactivo (botón, animación…)</strong></td>
+<td style="width: 24.9595%;"><br /></td>
+<td style="width: 24.9595%;"><br /></td>
+<td style="width: 24.9595%;"><br /></td>
+</tr>
+<tr>
+<td style="width: 24.9595%;"><strong>El texto es sencillo y se entiende bien</strong></td>
+<td style="width: 24.9595%;"><br /></td>
+<td style="width: 24.9595%;"><br /></td>
+<td style="width: 24.9595%;"><br /></td>
+</tr>
+<tr>
+<td style="width: 24.9595%;"><strong>Todo el grupo ha participado en su elaboración</strong></td>
+<td style="width: 24.9595%;"><br /></td>
+<td style="width: 24.9595%;"><br /></td>
+<td style="width: 24.9595%;"></td>
+</tr>
+</tbody>
+</table>
+<p><br /></p>
+<p><strong>RÚBRICA - Podcast</strong></p>
+<table border="1" style="width: 99.9677%; height: 163.333px;">
+<tbody>
+<tr style="height: 32.6667px;">
+<td style="width: 24.9919%; height: 32.6667px;"><strong>Criterio</strong></td>
+<td style="width: 24.9919%; height: 32.6667px;"><strong>Excelente</strong></td>
+<td style="width: 24.9919%; height: 32.6667px;"><strong>Bien</strong></td>
+<td style="width: 24.9919%; height: 32.6667px;"><strong>En proceso</strong></td>
+</tr>
+<tr style="height: 32.6667px;">
+<td style="width: 24.9919%; height: 32.6667px;"><strong>Expresión Oral</strong></td>
+<td style="width: 24.9919%; height: 32.6667px;">Se expresa con claridad, buen volumen y vocabulario específico</td>
+<td style="width: 24.9919%; height: 32.6667px;">Se expresa con claridad aunque con alguna duda</td>
+<td style="width: 24.9919%; height: 32.6667px;">Le cuesta expresarse con claridad</td>
+</tr>
+<tr style="height: 32.6667px;">
+<td style="width: 24.9919%; height: 32.6667px;"><strong>Contenido</strong></td>
+<td style="width: 24.9919%; height: 32.6667px;">Explica correctamente el servicio y cuándo llamar al 112</td>
+<td style="width: 24.9919%; height: 32.6667px;">Explica el servicio con algún error</td>
+<td style="width: 24.9919%; height: 32.6667px;">La explicación es incompleta</td>
+</tr>
+<tr style="height: 32.6667px;">
+<td style="width: 24.9919%; height: 32.6667px;"><strong>Participación</strong></td>
+<td style="width: 24.9919%; height: 32.6667px;"> Todas y todos los miembros del grupo participan activamente</td>
+<td style="width: 24.9919%; height: 32.6667px;">Participan la mayoría</td>
+<td style="width: 24.9919%; height: 32.6667px;">Solo participan uno o dos miembros</td>
+</tr>
+<tr style="height: 32.6667px;">
+<td style="width: 24.9919%; height: 32.6667px;"><strong>Audio </strong></td>
+<td style="width: 24.9919%; height: 32.6667px;">El audio se escucha con claridad sin ruidos</td>
+<td style="width: 24.9919%; height: 32.6667px;">El audio es aceptable con algún ruido</td>
+<td style="width: 24.9919%; height: 32.6667px;">El audio es difícil de escuchar</td>
+</tr>
+</tbody>
+</table>
+<p><br /> <br /><strong>Medidas de accesibilidad e inclusión (DUA)</strong></p>
+<p>Este recurso está diseñado para que todas y todos puedan participar:</p>
+<ul>
+<li>Los vídeos incluyen subtítulos cuando es posible</li>
+<li>Las actividades permiten diferentes formas de respuesta (oral, dibujada, gestual)</li>
+<li>Los agrupamientos son flexibles y heterogéneos</li>
+<li>Se utilizan apoyos visuales en todas las sesiones</li>
+<li>El lenguaje es sencillo y acompañado de imágenes</li>
+</ul>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778004802010-fq7ugdft3","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En este proyecto vamos a convertirnos en expertas y expertos en emergencias. Aprenderemos qué es el 112, para qué sirve, cuándo hay que llamar y quiénes son las personas que nos ayudan cuando lo necesitamos.</p>\n<p><strong>¿Qué vamos a hacer?</strong></p>\n<p>A lo largo de 9 sesiones vamos a:</p>\n<ul>\n<li>Escuchar cuentos y ver vídeos sobre los servicios de emergencias</li>\n<li>Jugar a ser reporteras y reporteros de emergencias</li>\n<li>Crear una infografía interactiva con Genially sobre los servicios del 112</li>\n<li>Grabar un podcast en el que explicaremos todo lo que hemos aprendido</li>\n<li>Construir un mural colectivo y hacer un dibujo individual</li>\n<li>¿Cómo trabajaremos?</li>\n</ul>\n<p>Trabajaremos de muchas formas distintas para que todas y todos podamos participar:</p>\n<ul>\n<li>En gran grupo en la asamblea</li>\n<li>En grupos pequeños de 3 o 4</li>\n<li>Por parejas</li>\n<li>De forma individual</li>\n<li>¿Cómo y cuándo se evaluará el trabajo?</li>\n</ul>\n<p>La evaluación será continua a lo largo de todo el proyecto. La docente observará el trabajo diario de cada alumna y alumno. Además, al final del proyecto se evaluarán dos productos:</p>\n<p>1. La infografía interactiva (Sesiones 6 y 7). Se evaluará con una lista de cotejo que recoge si la infografía incluye los elementos acordados, si tiene elementos interactivos y si el grupo ha colaborado en su elaboración.</p>\n<p>2. El podcast (Sesiones 8 y 9). Se evaluará con una rúbrica que valora la expresión oral, la claridad del mensaje, la participación de todos los miembros del grupo y la calidad del audio.</p>\n<p> <br /><strong>LISTA DE COTEJO - Infografía interactiva</strong></p>\n<table border=\"1\" style=\"width: 100%;\">\n<tbody>\n<tr>\n<td style=\"width: 24.9595%; text-align: center;\"><strong>CRITERIO</strong></td>\n<td style=\"width: 24.9595%; text-align: center;\"><strong>Sí</strong></td>\n<td style=\"width: 24.9595%; text-align: center;\"><strong>En proceso</strong></td>\n<td style=\"width: 24.9595%; text-align: center;\"><strong>No</strong></td>\n</tr>\n<tr>\n<td style=\"width: 24.9595%;\"><strong>La infografía incluye el nombre del servicio de emergencias</strong></td>\n<td style=\"width: 24.9595%;\"><br /></td>\n<td style=\"width: 24.9595%;\"><br /></td>\n<td style=\"width: 24.9595%;\"><br /></td>\n</tr>\n<tr>\n<td style=\"width: 24.9595%;\"><strong>Aparece al menos una imagen del servicio</strong></td>\n<td style=\"width: 24.9595%;\"><br /></td>\n<td style=\"width: 24.9595%;\"><br /></td>\n<td style=\"width: 24.9595%;\"><br /></td>\n</tr>\n<tr>\n<td style=\"width: 24.9595%;\"><strong>Tiene algún elemento interactivo (botón, animación…)</strong></td>\n<td style=\"width: 24.9595%;\"><br /></td>\n<td style=\"width: 24.9595%;\"><br /></td>\n<td style=\"width: 24.9595%;\"><br /></td>\n</tr>\n<tr>\n<td style=\"width: 24.9595%;\"><strong>El texto es sencillo y se entiende bien</strong></td>\n<td style=\"width: 24.9595%;\"><br /></td>\n<td style=\"width: 24.9595%;\"><br /></td>\n<td style=\"width: 24.9595%;\"><br /></td>\n</tr>\n<tr>\n<td style=\"width: 24.9595%;\"><strong>Todo el grupo ha participado en su elaboración</strong></td>\n<td style=\"width: 24.9595%;\"><br /></td>\n<td style=\"width: 24.9595%;\"><br /></td>\n<td style=\"width: 24.9595%;\"></td>\n</tr>\n</tbody>\n</table>\n<p><br /></p>\n<p><strong>RÚBRICA - Podcast</strong></p>\n<table border=\"1\" style=\"width: 99.9677%; height: 163.333px;\">\n<tbody>\n<tr style=\"height: 32.6667px;\">\n<td style=\"width: 24.9919%; height: 32.6667px;\"><strong>Criterio</strong></td>\n<td style=\"width: 24.9919%; height: 32.6667px;\"><strong>Excelente</strong></td>\n<td style=\"width: 24.9919%; height: 32.6667px;\"><strong>Bien</strong></td>\n<td style=\"width: 24.9919%; height: 32.6667px;\"><strong>En proceso</strong></td>\n</tr>\n<tr style=\"height: 32.6667px;\">\n<td style=\"width: 24.9919%; height: 32.6667px;\"><strong>Expresión Oral</strong></td>\n<td style=\"width: 24.9919%; height: 32.6667px;\">Se expresa con claridad, buen volumen y vocabulario específico</td>\n<td style=\"width: 24.9919%; height: 32.6667px;\">Se expresa con claridad aunque con alguna duda</td>\n<td style=\"width: 24.9919%; height: 32.6667px;\">Le cuesta expresarse con claridad</td>\n</tr>\n<tr style=\"height: 32.6667px;\">\n<td style=\"width: 24.9919%; height: 32.6667px;\"><strong>Contenido</strong></td>\n<td style=\"width: 24.9919%; height: 32.6667px;\">Explica correctamente el servicio y cuándo llamar al 112</td>\n<td style=\"width: 24.9919%; height: 32.6667px;\">Explica el servicio con algún error</td>\n<td style=\"width: 24.9919%; height: 32.6667px;\">La explicación es incompleta</td>\n</tr>\n<tr style=\"height: 32.6667px;\">\n<td style=\"width: 24.9919%; height: 32.6667px;\"><strong>Participación</strong></td>\n<td style=\"width: 24.9919%; height: 32.6667px;\"> Todas y todos los miembros del grupo participan activamente</td>\n<td style=\"width: 24.9919%; height: 32.6667px;\">Participan la mayoría</td>\n<td style=\"width: 24.9919%; height: 32.6667px;\">Solo participan uno o dos miembros</td>\n</tr>\n<tr style=\"height: 32.6667px;\">\n<td style=\"width: 24.9919%; height: 32.6667px;\"><strong>Audio </strong></td>\n<td style=\"width: 24.9919%; height: 32.6667px;\">El audio se escucha con claridad sin ruidos</td>\n<td style=\"width: 24.9919%; height: 32.6667px;\">El audio es aceptable con algún ruido</td>\n<td style=\"width: 24.9919%; height: 32.6667px;\">El audio es difícil de escuchar</td>\n</tr>\n</tbody>\n</table>\n<p><br /> <br /><strong>Medidas de accesibilidad e inclusión (DUA)</strong></p>\n<p>Este recurso está diseñado para que todas y todos puedan participar:</p>\n<ul>\n<li>Los vídeos incluyen subtítulos cuando es posible</li>\n<li>Las actividades permiten diferentes formas de respuesta (oral, dibujada, gestual)</li>\n<li>Los agrupamientos son flexibles y heterogéneos</li>\n<li>Se utilizan apoyos visuales en todas las sesiones</li>\n<li>El lenguaje es sencillo y acompañado de imágenes</li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778004641058-nfsxuw7jo</odePageId>
+  <odeParentPageId>page-1778004390587-9ghbsgdho</odeParentPageId>
+  <pageName>Sesión 1 — ¿Qué es el 112?</pageName>
+  <odeNavStructureOrder>8</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Sesión 1 — ¿Qué es el 112?</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778004641058-nfsxuw7jo</odePageId>
+      <odeBlockId>block-1778008029464-qetxpq356</odeBlockId>
+      <blockName>¿Qué vamos a aprender hoy?</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778004641058-nfsxuw7jo</odePageId>
+          <odeBlockId>block-1778008029464-qetxpq356</odeBlockId>
+          <odeIdeviceId>idevice-1778008029462-a73vudwoy</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Hoy amos a descubrir qué es el número 112 y para qué sirve.</strong></p>
+<p>Antes de la asamblea, veremos juntos este <a href="https://www.youtube.com/watch?v=XL_LGP1-iaA" title="">vídeo:https://www.youtube.com/watch?v=XL_LGP1-iaA </a></p>
+<p><strong> En la asamblea hablaremos de...</strong></p>
+<ul>
+<li>¿Habéis escuchado alguna vez el número 112?</li>
+<li>¿Sabéis para qué sirve?</li>
+<li>¿Alguien ha llamado alguna vez al 112 o conoce a alguien que lo haya hecho?</li>
+</ul>
+<p><strong>El cuento de hoy</strong></p>
+<p>Escucharemos el cuento: "Luna llama al 112"</p>
+<p>En el cuento, Luna es una niña de 4 años que encuentra a su abuela en el suelo. Con la ayuda de su madre aprende que hay que llamar al 112 cuando alguien necesita ayuda urgente.</p>
+<p><strong>Actividad individual</strong></p>
+<p>Después del cuento, cada alumna y alumno dibujará en su portfolio: "¿Qué es el 112 para mí?"</p>
+<p>Le dictará a la docente una frase que ella escribirá debajo del dibujo.</p>
+<p><strong>Juego de repaso  - Verdadero o Falso</strong></p>
+<p>¿El 112 es un número de emergencias? </p>
+<p>¿Puedo llamar al 112 para pedir una pizza? </p>
+<p>¿El 112 funciona las 24 horas del día? </p>
+<p>¿Solo pueden llamar al 112 las personas adultas? </p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778008029462-a73vudwoy","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Hoy amos a descubrir qué es el número 112 y para qué sirve.</strong></p>\n<p>Antes de la asamblea, veremos juntos este <a href=\"https://www.youtube.com/watch?v=XL_LGP1-iaA\" title=\"\">vídeo:https://www.youtube.com/watch?v=XL_LGP1-iaA </a></p>\n<p><strong> En la asamblea hablaremos de...</strong></p>\n<ul>\n<li>¿Habéis escuchado alguna vez el número 112?</li>\n<li>¿Sabéis para qué sirve?</li>\n<li>¿Alguien ha llamado alguna vez al 112 o conoce a alguien que lo haya hecho?</li>\n</ul>\n<p><strong>El cuento de hoy</strong></p>\n<p>Escucharemos el cuento: \"Luna llama al 112\"</p>\n<p>En el cuento, Luna es una niña de 4 años que encuentra a su abuela en el suelo. Con la ayuda de su madre aprende que hay que llamar al 112 cuando alguien necesita ayuda urgente.</p>\n<p><strong>Actividad individual</strong></p>\n<p>Después del cuento, cada alumna y alumno dibujará en su portfolio: \"¿Qué es el 112 para mí?\"</p>\n<p>Le dictará a la docente una frase que ella escribirá debajo del dibujo.</p>\n<p><strong>Juego de repaso  - Verdadero o Falso</strong></p>\n<p>¿El 112 es un número de emergencias? </p>\n<p>¿Puedo llamar al 112 para pedir una pizza? </p>\n<p>¿El 112 funciona las 24 horas del día? </p>\n<p>¿Solo pueden llamar al 112 las personas adultas? </p>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778008510006-etq2v4vs6</odePageId>
+  <odeParentPageId>page-1778004390587-9ghbsgdho</odeParentPageId>
+  <pageName>Sesión 2: Los servicios de emergencias</pageName>
+  <odeNavStructureOrder>9</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Sesión 2: Los servicios de emergencias</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778008510006-etq2v4vs6</odePageId>
+      <odeBlockId>block-1778008527695-nxyuus6yh</odeBlockId>
+      <blockName>¿Qué vamos a aprender hoy</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778008510006-etq2v4vs6</odePageId>
+          <odeBlockId>block-1778008527695-nxyuus6yh</odeBlockId>
+          <odeIdeviceId>idevice-1778008527686-vvrkiyzev</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Hoy vamos a conocer a las personas que trabajan en los servicios de emergencias: bomberas y bomberos, médicas y médicos, policías y personal de salvamento.</p>
+<p><strong>Vídeo</strong></p>
+<p><a href="https://youtu.be/as7m8Vcsafk?si=NCnH2qmm-p1i-5wy">https://youtu.be/as7m8Vcsafk?si=NCnH2qmm-p1i-5wy</a></p>
+<p><strong>Contenido - Los servicios de emergencias</strong></p>
+<p>Cuando llamamos al 112, nos atienden personas muy preparadas que trabajan para ayudarnos. Estos son los principales servicios:</p>
+<ul>
+<li>Bomberas y bomberos: Apagan incendios, rescatan personas atrapadas y ayudan en accidentes. Van en el camión de bomberos y llevan trajes especiales para protegerse del fuego.</li>
+<li>Médicas, médicos y personal sanitario: Cuidan a las personas que están heridas o enfermas. Llegan en ambulancia y llevan un maletín con material sanitario.</li>
+<li>Policías: Protegen a las personas, regulan el tráfico y ayudan en situaciones de peligro. Van en coche patrulla o a pie.</li>
+<li>Salvamento marítimo: Ayudan a las personas que tienen problemas en el mar. Usan lanchas y helicópteros.</li>
+</ul>
+<p><strong>Juego de repaso - Relaciona</strong></p>
+<p><strong>Actividad en grupo</strong></p>
+<p>En grupos pequeños, cada equipo recibe tarjetas con imágenes de los servicios de emergencias y las clasifica en un mural colectivo.</p>
+<p><strong>Preguntas de repaso</strong></p>
+<ol>
+<li>¿Quién viene si hay un incendio?</li>
+<li>¿En qué va la médica o el médico?</li>
+<li>¿Qué hace la policía?</li>
+</ol>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778008527686-vvrkiyzev","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Hoy vamos a conocer a las personas que trabajan en los servicios de emergencias: bomberas y bomberos, médicas y médicos, policías y personal de salvamento.</p>\n<p><strong>Vídeo</strong></p>\n<p><a href=\"https://youtu.be/as7m8Vcsafk?si=NCnH2qmm-p1i-5wy\">https://youtu.be/as7m8Vcsafk?si=NCnH2qmm-p1i-5wy</a></p>\n<p><strong>Contenido - Los servicios de emergencias</strong></p>\n<p>Cuando llamamos al 112, nos atienden personas muy preparadas que trabajan para ayudarnos. Estos son los principales servicios:</p>\n<ul>\n<li>Bomberas y bomberos: Apagan incendios, rescatan personas atrapadas y ayudan en accidentes. Van en el camión de bomberos y llevan trajes especiales para protegerse del fuego.</li>\n<li>Médicas, médicos y personal sanitario: Cuidan a las personas que están heridas o enfermas. Llegan en ambulancia y llevan un maletín con material sanitario.</li>\n<li>Policías: Protegen a las personas, regulan el tráfico y ayudan en situaciones de peligro. Van en coche patrulla o a pie.</li>\n<li>Salvamento marítimo: Ayudan a las personas que tienen problemas en el mar. Usan lanchas y helicópteros.</li>\n</ul>\n<p><strong>Juego de repaso - Relaciona</strong></p>\n<p><strong>Actividad en grupo</strong></p>\n<p>En grupos pequeños, cada equipo recibe tarjetas con imágenes de los servicios de emergencias y las clasifica en un mural colectivo.</p>\n<p><strong>Preguntas de repaso</strong></p>\n<ol>\n<li>¿Quién viene si hay un incendio?</li>\n<li>¿En qué va la médica o el médico?</li>\n<li>¿Qué hace la policía?</li>\n</ol>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778004651191-z8nmy1g8d</odePageId>
+  <odeParentPageId>page-1778004390587-9ghbsgdho</odeParentPageId>
+  <pageName>Sesión 3 — ¿Cuándo llamamos al 112?</pageName>
+  <odeNavStructureOrder>10</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Sesión 3 — ¿Cuándo llamamos al 112?</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778004651191-z8nmy1g8d</odePageId>
+      <odeBlockId>block-1778008763085-ci3cfj2oo</odeBlockId>
+      <blockName>¿Qué vamos a aprender hoy?</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778004651191-z8nmy1g8d</odePageId>
+          <odeBlockId>block-1778008763085-ci3cfj2oo</odeBlockId>
+          <odeIdeviceId>idevice-1778008763082-rbcc1gj68</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Hoy vamos a aprender a distinguir cuándo es necesario llamar al 112 y cuándo no.</p>
+<p><strong>Contenido</strong></p>
+<p>El 112 es para emergencias de verdad. Una emergencia es una situación en la que alguien necesita ayuda urgente y no puede esperar.</p>
+<p>✅ Sí llamamos al 112 cuando...</p>
+<ul>
+<li>Hay un incendio</li>
+<li>Alguien está herido o muy enfermo</li>
+<li>Hay un accidente de tráfico</li>
+<li>Alguien está en peligro</li>
+</ul>
+<p>❌ No llamamos al 112 cuando...</p>
+<ul>
+<li>Queremos preguntar la hora</li>
+<li>Se nos ha perdido un juguete</li>
+<li>Queremos hablar con alguien</li>
+<li>Tenemos un pequeño raspón que no sangra mucho</li>
+</ul>
+<p>⚠️ ¡Importante! Llamar al 112 sin que haya una emergencia real hace que las operadoras y operadores no puedan atender a quien de verdad lo necesita.<strong> ¡Es muy importante usarlo bien!</strong></p>
+<p><strong></strong></p>
+<p><strong>¿Llamo o no llamo?</strong></p>
+<p>Situación 1: El abuelo de Ana se ha caído y no puede levantarse. ¿Llamamos al 112?</p>
+<p>✅ Sí, es una emergencia<br />❌ No, no hace falta</p>
+<p>Situación 2: A Pablo se le ha perdido su pelota en el parque. ¿Llamamos al 112?</p>
+<p>❌ No, no es una emergencia<br />✅ Sí, llamamos</p>
+<p>Situación 3: Hay humo saliendo de una casa. ¿Llamamos al 112?</p>
+<p>✅ Sí, puede ser un incendio<br />❌ No, esperamos a ver qué pasa</p>
+<p>Situación 4: María quiere saber qué tiempo va a hacer mañana. ¿Llamamos al 112?</p>
+<p>❌ No, el 112 no es para eso<br />✅ Sí, ellos nos dirán el tiempo</p>
+<p><strong>Actividad por parejas</strong></p>
+<p>Cada pareja recibe 6 tarjetas con situaciones distintas y las clasifica en dos grupos: "Llamo al 112" y "No llamo al 112".</p>
+<p>Después, ponen en común con el gran grupo y debaten si hay dudas.</p>
+<p><br /><br /> <br /> <br /> <br /> <br /> <br /> <br /> <br /> <br /> <br /> <br /> <br /> </p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778008763082-rbcc1gj68","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Hoy vamos a aprender a distinguir cuándo es necesario llamar al 112 y cuándo no.</p>\n<p><strong>Contenido</strong></p>\n<p>El 112 es para emergencias de verdad. Una emergencia es una situación en la que alguien necesita ayuda urgente y no puede esperar.</p>\n<p>✅ Sí llamamos al 112 cuando...</p>\n<ul>\n<li>Hay un incendio</li>\n<li>Alguien está herido o muy enfermo</li>\n<li>Hay un accidente de tráfico</li>\n<li>Alguien está en peligro</li>\n</ul>\n<p>❌ No llamamos al 112 cuando...</p>\n<ul>\n<li>Queremos preguntar la hora</li>\n<li>Se nos ha perdido un juguete</li>\n<li>Queremos hablar con alguien</li>\n<li>Tenemos un pequeño raspón que no sangra mucho</li>\n</ul>\n<p>⚠️ ¡Importante! Llamar al 112 sin que haya una emergencia real hace que las operadoras y operadores no puedan atender a quien de verdad lo necesita.<strong> ¡Es muy importante usarlo bien!</strong></p>\n<p><strong></strong></p>\n<p><strong>¿Llamo o no llamo?</strong></p>\n<p>Situación 1: El abuelo de Ana se ha caído y no puede levantarse. ¿Llamamos al 112?</p>\n<p>✅ Sí, es una emergencia<br />❌ No, no hace falta</p>\n<p>Situación 2: A Pablo se le ha perdido su pelota en el parque. ¿Llamamos al 112?</p>\n<p>❌ No, no es una emergencia<br />✅ Sí, llamamos</p>\n<p>Situación 3: Hay humo saliendo de una casa. ¿Llamamos al 112?</p>\n<p>✅ Sí, puede ser un incendio<br />❌ No, esperamos a ver qué pasa</p>\n<p>Situación 4: María quiere saber qué tiempo va a hacer mañana. ¿Llamamos al 112?</p>\n<p>❌ No, el 112 no es para eso<br />✅ Sí, ellos nos dirán el tiempo</p>\n<p><strong>Actividad por parejas</strong></p>\n<p>Cada pareja recibe 6 tarjetas con situaciones distintas y las clasifica en dos grupos: \"Llamo al 112\" y \"No llamo al 112\".</p>\n<p>Después, ponen en común con el gran grupo y debaten si hay dudas.</p>\n<p><br /><br /> <br /> <br /> <br /> <br /> <br /> <br /> <br /> <br /> <br /> <br /> <br /> </p>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778004662184-acjpbll9b</odePageId>
+  <odeParentPageId>page-1778004390587-9ghbsgdho</odeParentPageId>
+  <pageName>Sesión 4 — ¡Simulamos una llamada!</pageName>
+  <odeNavStructureOrder>13</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Sesión 4 — ¡Simulamos una llamada!</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778004662184-acjpbll9b</odePageId>
+      <odeBlockId>block-1778009276408-ludstrelc</odeBlockId>
+      <blockName>Vamos a practicar cómo hacer una llamada al 112 correctamente mediante el juego dramático.</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778004662184-acjpbll9b</odePageId>
+          <odeBlockId>block-1778009276408-ludstrelc</odeBlockId>
+          <odeIdeviceId>idevice-1778009276405-flvn64z0y</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Contenido -¿Qué digo cuando llamo al 112?</strong></p>
+<p>Cuando llamas al 112, la operadora o el operador te preguntará:</p>
+<ul>
+<li>¿Qué ha pasado? → Explica la emergencia con calma</li>
+<li>¿Dónde estás? → Di tu dirección o describe el lugar</li>
+<li>¿Cómo te llamas? → Di tu nombre</li>
+<li>¿Hay alguien herido? → Describe cómo está la persona</li>
+</ul>
+<p><strong>Recuerda:</strong></p>
+<ul>
+<li>Habla despacio y con calma</li>
+<li>Escucha lo que te digan</li>
+<li>No cuelgues hasta que te lo digan</li>
+</ul>
+<p><strong>Actividad - Role-play por parejas</strong></p>
+<p>Una persona hace de ciudadana o ciudadano que llama y otra hace de operadora u operador del 112.</p>
+<p>Se repartirán tarjetas de situación con diferentes emergencias. Cada pareja practica la llamada y luego cambia los roles.</p>
+<p><strong>Soporte</strong>: Teléfonos de juguete del aula o teléfonos móviles desconectados como atrezzo.</p>
+<p><strong>Evaluación</strong>: La docente observa con la lista de cotejo durante el role-play.</p>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778009276405-flvn64z0y","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Contenido -¿Qué digo cuando llamo al 112?</strong></p>\n<p>Cuando llamas al 112, la operadora o el operador te preguntará:</p>\n<ul>\n<li>¿Qué ha pasado? → Explica la emergencia con calma</li>\n<li>¿Dónde estás? → Di tu dirección o describe el lugar</li>\n<li>¿Cómo te llamas? → Di tu nombre</li>\n<li>¿Hay alguien herido? → Describe cómo está la persona</li>\n</ul>\n<p><strong>Recuerda:</strong></p>\n<ul>\n<li>Habla despacio y con calma</li>\n<li>Escucha lo que te digan</li>\n<li>No cuelgues hasta que te lo digan</li>\n</ul>\n<p><strong>Actividad - Role-play por parejas</strong></p>\n<p>Una persona hace de ciudadana o ciudadano que llama y otra hace de operadora u operador del 112.</p>\n<p>Se repartirán tarjetas de situación con diferentes emergencias. Cada pareja practica la llamada y luego cambia los roles.</p>\n<p><strong>Soporte</strong>: Teléfonos de juguete del aula o teléfonos móviles desconectados como atrezzo.</p>\n<p><strong>Evaluación</strong>: La docente observa con la lista de cotejo durante el role-play.</p>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778004674052-6gmhvk087</odePageId>
+  <odeParentPageId>page-1778004390587-9ghbsgdho</odeParentPageId>
+  <pageName>Sesión 5 — Exploramos en el ordenador</pageName>
+  <odeNavStructureOrder>14</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Sesión 5 — Exploramos en el ordenador</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778004674052-6gmhvk087</odePageId>
+      <odeBlockId>block-1778009408368-86kiz84df</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778004674052-6gmhvk087</odePageId>
+          <odeBlockId>block-1778009408368-86kiz84df</odeBlockId>
+          <odeIdeviceId>idevice-1778009408365-m64rv17m4</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Vamos a explorar recursos digitales sobre los servicios de emergencias usando las tabletas del centro.</p>
+<p>112 Asturias — Recursos educativos</p>
+<p>Smile and Learn — Profesiones de emergencias</p>
+<p>Educación Vial — DGT infantil</p>
+<p><strong>Actividad digital</strong></p>
+<p>En grupos pequeños, cada equipo busca imágenes de su servicio de emergencias asignado y las guarda en una carpeta compartida de Google Drive (cuenta docente) para usarlas en la infografía de las sesiones siguientes.</p>
+<p><strong>Juego de repaso - Sopa de palabras</strong></p>
+<p>Palabras a encontrar: BOMBERO · AMBULANCIA · POLICÍA · EMERGENCIA · SIRENA · RESCATE · LLAMADA</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778009408365-m64rv17m4","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Vamos a explorar recursos digitales sobre los servicios de emergencias usando las tabletas del centro.</p>\n<p>112 Asturias — Recursos educativos</p>\n<p>Smile and Learn — Profesiones de emergencias</p>\n<p>Educación Vial — DGT infantil</p>\n<p><strong>Actividad digital</strong></p>\n<p>En grupos pequeños, cada equipo busca imágenes de su servicio de emergencias asignado y las guarda en una carpeta compartida de Google Drive (cuenta docente) para usarlas en la infografía de las sesiones siguientes.</p>\n<p><strong>Juego de repaso - Sopa de palabras</strong></p>\n<p>Palabras a encontrar: BOMBERO · AMBULANCIA · POLICÍA · EMERGENCIA · SIRENA · RESCATE · LLAMADA</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778004691031-ulbmejxsk</odePageId>
+  <odeParentPageId>page-1778004390587-9ghbsgdho</odeParentPageId>
+  <pageName>Sesiones 6 y 7 — Nuestra infografía</pageName>
+  <odeNavStructureOrder>16</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Sesiones 6 y 7 — Nuestra infografía</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778004691031-ulbmejxsk</odePageId>
+      <odeBlockId>block-1778009520137-d7oqjb6jd</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778004691031-ulbmejxsk</odePageId>
+          <odeBlockId>block-1778009520137-d7oqjb6jd</odeBlockId>
+          <odeIdeviceId>idevice-1778009520128-tj0btqpbe</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Vamos a crear una infografía interactiva con Genially sobre nuestro servicio de emergencias.</p>
+<p><strong>¿Qué es una infografía?</strong></p>
+<p>Una infografía es una imagen que explica información de forma visual, con dibujos, colores y textos cortos. La nuestra será interactiva: tendrá botones que al pulsarlos mostrarán más información.</p>
+<p><strong>¿Cómo la hacemos?</strong></p>
+<p>Usaremos la aplicación Genially</p>
+<p><strong>Paso a paso:</strong></p>
+<ol>
+<li>La docente abre Genially en la pizarra digital</li>
+<li>Cada grupo elige una plantilla sencilla</li>
+<li>Añadimos el nombre de nuestro servicio de emergencias</li>
+<li>Insertamos imágenes que encontramos en la sesión 5</li>
+<li>Añadimos un botón interactivo con información extra</li>
+<li>Revisamos y guardamos</li>
+</ol>
+<p>Sesión 6: Creación de la infografía</p>
+<p>Sesión 7: Revisión, mejora y presentación al gran grupo</p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778009520128-tj0btqpbe","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Vamos a crear una infografía interactiva con Genially sobre nuestro servicio de emergencias.</p>\n<p><strong>¿Qué es una infografía?</strong></p>\n<p>Una infografía es una imagen que explica información de forma visual, con dibujos, colores y textos cortos. La nuestra será interactiva: tendrá botones que al pulsarlos mostrarán más información.</p>\n<p><strong>¿Cómo la hacemos?</strong></p>\n<p>Usaremos la aplicación Genially</p>\n<p><strong>Paso a paso:</strong></p>\n<ol>\n<li>La docente abre Genially en la pizarra digital</li>\n<li>Cada grupo elige una plantilla sencilla</li>\n<li>Añadimos el nombre de nuestro servicio de emergencias</li>\n<li>Insertamos imágenes que encontramos en la sesión 5</li>\n<li>Añadimos un botón interactivo con información extra</li>\n<li>Revisamos y guardamos</li>\n</ol>\n<p>Sesión 6: Creación de la infografía</p>\n<p>Sesión 7: Revisión, mejora y presentación al gran grupo</p>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778004700268-o3q5sadgh</odePageId>
+  <odeParentPageId>page-1778004390587-9ghbsgdho</odeParentPageId>
+  <pageName>Sesiones 8 y 9 — Nuestro podcast</pageName>
+  <odeNavStructureOrder>17</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Sesiones 8 y 9 — Nuestro podcast</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778004700268-o3q5sadgh</odePageId>
+      <odeBlockId>block-1778009652236-ys4ufi94h</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778004700268-o3q5sadgh</odePageId>
+          <odeBlockId>block-1778009652236-ys4ufi94h</odeBlockId>
+          <odeIdeviceId>idevice-1778009652232-4ex4x12gd</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Vamos a grabar un podcast en el que explicaremos todo lo que hemos aprendido sobre nuestro servicio de emergencias.</p>
+<p><strong>¿Qué es un podcast?</strong></p>
+<p>Un podcast es un programa de audio que se puede escuchar en cualquier momento. ¡Vosotras y vosotros vais a ser las protagonistas y los protagonistas del nuestro!</p>
+<p><strong>¿Cómo lo hacemos?</strong></p>
+<p><strong>Herramienta</strong>: GarageBand (iPad) </p>
+<p><strong>Paso a paso:</strong></p>
+<p>Sesión 8 — Preparamos el guion:</p>
+<ol>
+<li>En gran grupo decidimos el nombre del podcast: "Radio Emergencias"</li>
+<li>Cada grupo pequeño prepara su guion con ayuda de la docente:Presentación: "Hola, somos el equipo de [nombre del servicio]. Hoy os vamos a contar..."</li>
+<li>Contenido: qué hace su servicio, cuándo llamar al 112, algo curioso</li>
+<li>Despedida: "Recordad, ante una emergencia, ¡llamad al 112!"</li>
+<li>Ensayamos en voz alta</li>
+</ol>
+<p>Sesión 9 — Grabamos:</p>
+<ol>
+<li>La docente prepara GarageBand en el iPad</li>
+<li>Cada grupo graba su episodio (se puede repetir si es necesario)</li>
+<li>Escuchamos todos los episodios juntos</li>
+<li>Asamblea de cierre: ¿qué hemos aprendido?</li>
+</ol>
+<p><strong>Soporte digital:</strong> Los episodios se publican en el Google Classroom donde las familias lo podrán escuchar.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778009652232-4ex4x12gd","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Vamos a grabar un podcast en el que explicaremos todo lo que hemos aprendido sobre nuestro servicio de emergencias.</p>\n<p><strong>¿Qué es un podcast?</strong></p>\n<p>Un podcast es un programa de audio que se puede escuchar en cualquier momento. ¡Vosotras y vosotros vais a ser las protagonistas y los protagonistas del nuestro!</p>\n<p><strong>¿Cómo lo hacemos?</strong></p>\n<p><strong>Herramienta</strong>: GarageBand (iPad) </p>\n<p><strong>Paso a paso:</strong></p>\n<p>Sesión 8 — Preparamos el guion:</p>\n<ol>\n<li>En gran grupo decidimos el nombre del podcast: \"Radio Emergencias\"</li>\n<li>Cada grupo pequeño prepara su guion con ayuda de la docente:Presentación: \"Hola, somos el equipo de [nombre del servicio]. Hoy os vamos a contar...\"</li>\n<li>Contenido: qué hace su servicio, cuándo llamar al 112, algo curioso</li>\n<li>Despedida: \"Recordad, ante una emergencia, ¡llamad al 112!\"</li>\n<li>Ensayamos en voz alta</li>\n</ol>\n<p>Sesión 9 — Grabamos:</p>\n<ol>\n<li>La docente prepara GarageBand en el iPad</li>\n<li>Cada grupo graba su episodio (se puede repetir si es necesario)</li>\n<li>Escuchamos todos los episodios juntos</li>\n<li>Asamblea de cierre: ¿qué hemos aprendido?</li>\n</ol>\n<p><strong>Soporte digital:</strong> Los episodios se publican en el Google Classroom donde las familias lo podrán escuchar.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778004711364-ohz4mc02f</odePageId>
+  <odeParentPageId>page-1778004390587-9ghbsgdho</odeParentPageId>
+  <pageName>Diccionario de emergencias</pageName>
+  <odeNavStructureOrder>18</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Diccionario de emergencias</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778004711364-ohz4mc02f</odePageId>
+      <odeBlockId>block-1778009863607-vmehkc1tv</odeBlockId>
+      <blockName>Palabras que hemos aprendido</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778004711364-ohz4mc02f</odePageId>
+          <odeBlockId>block-1778009863607-vmehkc1tv</odeBlockId>
+          <odeIdeviceId>idevice-1778009863605-wnozloafr</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>🚨 Emergencia: Situación urgente en la que una persona necesita ayuda inmediata y no puede esperar.</p>
+<p>📞 112: Número de teléfono gratuito que funciona las 24 horas del día, los 365 días del año, para pedir ayuda en una emergencia. Funciona en toda Europa.</p>
+<p>🚒 Bombera / Bombero: Persona que trabaja apagando incendios, rescatando a personas atrapadas y ayudando en accidentes. Van en el camión de bomberos.</p>
+<p>🚑 Ambulancia: Vehículo especial que transporta a personas enfermas o heridas al hospital. Lleva a médicas, médicos y personal sanitario.</p>
+<p>🚓 Policía: Persona que protege a la ciudadanía, mantiene el orden y ayuda en situaciones de peligro.</p>
+<p>🚤 Salvamento marítimo: Servicio que ayuda a las personas que tienen problemas en el mar, ríos o lagos. Usan lanchas y helicópteros.</p>
+<p>🎙️ Operadora / Operador: Persona que atiende las llamadas al 112, escucha el problema y manda a los servicios de emergencias necesarios.</p>
+<p>🦺 Rescate: Acción de sacar a una persona de una situación de peligro y ponerla a salvo.</p>
+<p>🔔 Sirena: Señal sonora que usan los vehículos de emergencias para avisar de que van a gran velocidad y necesitan paso libre.</p>
+<p>🏥 Hospital: Centro médico donde se atiende a personas enfermas o heridas de forma especializada.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778009863605-wnozloafr","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>🚨 Emergencia: Situación urgente en la que una persona necesita ayuda inmediata y no puede esperar.</p>\n<p>📞 112: Número de teléfono gratuito que funciona las 24 horas del día, los 365 días del año, para pedir ayuda en una emergencia. Funciona en toda Europa.</p>\n<p>🚒 Bombera / Bombero: Persona que trabaja apagando incendios, rescatando a personas atrapadas y ayudando en accidentes. Van en el camión de bomberos.</p>\n<p>🚑 Ambulancia: Vehículo especial que transporta a personas enfermas o heridas al hospital. Lleva a médicas, médicos y personal sanitario.</p>\n<p>🚓 Policía: Persona que protege a la ciudadanía, mantiene el orden y ayuda en situaciones de peligro.</p>\n<p>🚤 Salvamento marítimo: Servicio que ayuda a las personas que tienen problemas en el mar, ríos o lagos. Usan lanchas y helicópteros.</p>\n<p>🎙️ Operadora / Operador: Persona que atiende las llamadas al 112, escucha el problema y manda a los servicios de emergencias necesarios.</p>\n<p>🦺 Rescate: Acción de sacar a una persona de una situación de peligro y ponerla a salvo.</p>\n<p>🔔 Sirena: Señal sonora que usan los vehículos de emergencias para avisar de que van a gran velocidad y necesitan paso libre.</p>\n<p>🏥 Hospital: Centro médico donde se atiende a personas enfermas o heridas de forma especializada.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778004727445-r46rs8ndi</odePageId>
+  <odeParentPageId>page-1778004390587-9ghbsgdho</odeParentPageId>
+  <pageName>Atribución y descarga</pageName>
+  <odeNavStructureOrder>19</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Atribución y descarga</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778004727445-r46rs8ndi</odePageId>
+      <odeBlockId>block-1778009981771-95i33ov6x</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778004727445-r46rs8ndi</odePageId>
+          <odeBlockId>block-1778009981771-95i33ov6x</odeBlockId>
+          <odeIdeviceId>idevice-1778009981768-8glf4ovhl</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Autoría</strong>: esta guía docente ha sido elaborada por Silvia Whelan Meana, tutora del aula de 4 años del Colegio Amor de Dios, Oviedo, en el marco del curso de formación en Competencia Digital Docente – Nivel B2.</p>
+<p><strong>Licencia</strong>: este recurso educativo abierto se publica bajo licencia:</p>
+<p>Creative Commons – Reconocimiento – Compartir Igual 4.0 Internacional (CC BY-SA 4.0)</p>
+<p>Eres libre de compartir y adaptar este material siempre que reconozcas la autoría y distribuyas las obras derivadas bajo la misma licencia. Más información sobre la licencia CC BY-SA 4.0. </p>
+<p>Descarga del fichero fuente: Puedes descargar el fichero fuente de esta situación de aprendizaje en formato .elp (eXeLearning) para editarlo y adaptarlo a tu contexto.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778009981768-8glf4ovhl","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Autoría</strong>: esta guía docente ha sido elaborada por Silvia Whelan Meana, tutora del aula de 4 años del Colegio Amor de Dios, Oviedo, en el marco del curso de formación en Competencia Digital Docente – Nivel B2.</p>\n<p><strong>Licencia</strong>: este recurso educativo abierto se publica bajo licencia:</p>\n<p>Creative Commons – Reconocimiento – Compartir Igual 4.0 Internacional (CC BY-SA 4.0)</p>\n<p>Eres libre de compartir y adaptar este material siempre que reconozcas la autoría y distribuyas las obras derivadas bajo la misma licencia. Más información sobre la licencia CC BY-SA 4.0. </p>\n<p>Descarga del fichero fuente: Puedes descargar el fichero fuente de esta situación de aprendizaje en formato .elp (eXeLearning) para editarlo y adaptarlo a tu contexto.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
